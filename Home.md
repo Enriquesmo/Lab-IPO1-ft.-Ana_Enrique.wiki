@@ -23,15 +23,15 @@ Grupo de desarrolladores de IPO 1 del laboratorio BC1 con el horario semanal de 
 
 Aquí podremos encontrar todo el trabajo realizado durante los últimos meses. Está presentado en distintas secciones, que podrán ser accedidas desde el menú situado a la derecha. Las secciones son:
 
-### [1. Diario de grupo]()
+### [1. Diario de grupo](https://github.com/Enriquesmo/Lab-IPO1-ft.-Ana_Enrique/wiki/1.-Diario-de-Grupo)
 
 Este módulo contendrá el Diario de grupo donde se resumen todos los detalles ocurridos durante el proyecto ordenados de forma temporal. Se incluirán todas las decisiones importantes, así como, todos los problemas y sus soluciones, las tareas realizadas, roles asignados, entre otros. 
 
-### [2. Actas de reunión]()
+### [2. Actas de reunión](https://github.com/Enriquesmo/Lab-IPO1-ft.-Ana_Enrique/wiki/2.-Actas-de-reunión)
 
 Este módulo albergará todas las actas de las reuniones que vayamos realizando. Así también podremos ver la evolución de todo el proceso desde el primero hasta el último día.
 
-### [3. Prototipado de la Aplicación]()
+### [3. Prototipado de la Aplicación](https://github.com/Enriquesmo/Lab-IPO1-ft.-Ana_Enrique/wiki/3.-Prototipado-de-la-Aplicación)
 
 Este módulo contendrá todos los prototipos que hemos ido desarrollando a lo largo del proyecto.
 
