@@ -1,7 +1,7 @@
 
 # Laboratorio - Aplicación Gestión de Rutas Senderistas.
 
-![header]()
+![header](https://github.com/Enriquesmo/Lab-IPO1-ft.-Ana_Enrique/blob/master/Rutas-senderismo.jpg)
 
 ## Descripción
 
